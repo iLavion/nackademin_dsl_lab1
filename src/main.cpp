@@ -1,8 +1,8 @@
-#include "search.h"
-
 #include <cstddef>
 #include <iostream>
 #include <vector>
+
+#include "search.h"
 
 void print_result(const char* algorithm, bool found, std::size_t index) {
     std::cout << algorithm << ": ";
