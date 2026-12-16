@@ -16,8 +16,8 @@ bool binary_search(const std::vector<int>& values, int target, std::size_t& resu
     std::size_t low = 0;
     std::size_t high = values.size();
 
-    while (low <= high) {
-        std::size_t mid = low + (high - low) / 2;
+    while (low < high) {
+        const std::size_t mid = low + (high - low) / 2;
         if (values[mid] == target) {
             result_index = mid;
             return true;
